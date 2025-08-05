@@ -29,7 +29,7 @@ namespace ExpenseApplication.Controllers
         // GET: Transaction/Create
         public IActionResult AddOrEdit()
         {
-            ViewData["CategoryId"] = new SelectList(_context.Categories, "CategoryId", "CategoryId");
+            ViewData["CategoryId"] = new SelectList(_context.Categories, "CategoryId", "CategoryId"); 
             return View(new Transaction());
         }
 
